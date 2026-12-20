@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 545" role="img" aria-label="Observed drops, expected drops, and chance of at least 4 drops by kill count">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="80" y="32" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#17243a">Loot drops vs. expected items</text>
+<rect x="650" y="7" width="230" height="65" rx="8" fill="#f7f9fc" stroke="#b9cce2"/>
+<text x="662" y="24" font-family="Arial, sans-serif" font-size="12" fill="#596579">Expected rate: 1 item per 56 KC</text>
+<line x1="662" y1="32" x2="868" y2="32" stroke="#dce5ef"/>
+<text x="662" y="49" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#17243a">Longest Dry Streak</text>
+<text x="868" y="49" text-anchor="end" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#2367ae">350 KC</text>
+<text x="662" y="66" font-family="Arial, sans-serif" font-size="12" fill="#596579"><tspan font-weight="700">0.18%</tspan> chance of 0 drops</text>
+<line x1="80" y1="470.00" x2="900" y2="470.00" stroke="#e6eaf0"/>
+<text x="66" y="475.00" text-anchor="end" font-family="Arial, sans-serif" font-size="13" fill="#596579">0</text>
+<line x1="80" y1="426.67" x2="900" y2="426.67" stroke="#e6eaf0"/>
+<text x="66" y="431.67" text-anchor="end" font-family="Arial, sans-serif" font-size="13" fill="#596579">1</text>
+<line x1="80" y1="383.33" x2="900" y2="383.33" stroke="#e6eaf0"/>
+<text x="66" y="388.33" text-anchor="end" font-family="Arial, sans-serif" font-size="13" fill="#596579">2</text>
+<line x1="80" y1="340.00" x2="900" y2="340.00" stroke="#e6eaf0"/>
+<text x="66" y="345.00" text-anchor="end" font-family="Arial, sans-serif" font-size="13" fill="#596579">3</text>
+<line x1="80" y1="296.67" x2="900" y2="296.67" stroke="#e6eaf0"/>
+<text x="66" y="301.67" text-anchor="end" font-family="Arial, sans-serif" font-size="13" fill="#596579">4</text>
+<line x1="80" y1="253.33" x2="900" y2="253.33" stroke="#e6eaf0"/>
+<text x="66" y="258.33" text-anchor="end" font-family="Arial, sans-serif" font-size="13" fill="#596579">5</text>
+<line x1="80" y1="210.00" x2="900" y2="210.00" stroke="#e6eaf0"/>
+<text x="66" y="215.00" text-anchor="end" font-family="Arial, sans-serif" font-size="13" fill="#596579">6</text>
+<line x1="80" y1="166.67" x2="900" y2="166.67" stroke="#e6eaf0"/>
+<text x="66" y="171.67" text-anchor="end" font-family="Arial, sans-serif" font-size="13" fill="#596579">7</text>
+<line x1="80" y1="123.33" x2="900" y2="123.33" stroke="#e6eaf0"/>
+<text x="66" y="128.33" text-anchor="end" font-family="Arial, sans-serif" font-size="13" fill="#596579">8</text>
+<line x1="80.00" y1="470.00" x2="80.00" y2="476.00" stroke="#8793a4"/>
+<text x="80.00" y="495.00" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#596579">0</text>
+<line x1="182.73" y1="470.00" x2="182.73" y2="476.00" stroke="#8793a4"/>
+<text x="182.73" y="495.00" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#596579">56</text>
+<line x1="285.46" y1="470.00" x2="285.46" y2="476.00" stroke="#8793a4"/>
+<text x="285.46" y="495.00" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#596579">112</text>
+<line x1="388.19" y1="470.00" x2="388.19" y2="476.00" stroke="#8793a4"/>
+<text x="388.19" y="495.00" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#596579">168</text>
+<line x1="490.92" y1="470.00" x2="490.92" y2="476.00" stroke="#8793a4"/>
+<text x="490.92" y="495.00" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#596579">224</text>
+<line x1="593.65" y1="470.00" x2="593.65" y2="476.00" stroke="#8793a4"/>
+<text x="593.65" y="495.00" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#596579">280</text>
+<line x1="696.38" y1="470.00" x2="696.38" y2="476.00" stroke="#8793a4"/>
+<text x="696.38" y="495.00" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#596579">336</text>
+<line x1="799.11" y1="470.00" x2="799.11" y2="476.00" stroke="#8793a4"/>
+<text x="799.11" y="495.00" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#596579">392</text>
+<line x1="900.00" y1="470.00" x2="900.00" y2="476.00" stroke="#8793a4"/>
+<text x="900.00" y="495.00" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#596579">447</text>
+<line x1="900" y1="470.00" x2="906" y2="470.00" stroke="#8793a4"/>
+<text x="912" y="475.00" font-family="Arial, sans-serif" font-size="13" fill="#596579">0%</text>
+<line x1="900" y1="372.50" x2="906" y2="372.50" stroke="#8793a4"/>
+<text x="912" y="377.50" font-family="Arial, sans-serif" font-size="13" fill="#596579">25%</text>
+<line x1="900" y1="275.00" x2="906" y2="275.00" stroke="#8793a4"/>
+<text x="912" y="280.00" font-family="Arial, sans-serif" font-size="13" fill="#596579">50%</text>
+<line x1="900" y1="177.50" x2="906" y2="177.50" stroke="#8793a4"/>
+<text x="912" y="182.50" font-family="Arial, sans-serif" font-size="13" fill="#596579">75%</text>
+<line x1="900" y1="80.00" x2="906" y2="80.00" stroke="#8793a4"/>
+<text x="912" y="85.00" font-family="Arial, sans-serif" font-size="13" fill="#596579">100%</text>
+<line x1="80" y1="80" x2="80" y2="470.00" stroke="#8793a4" stroke-width="1.5"/>
+<line x1="80" y1="470.00" x2="900" y2="470.00" stroke="#8793a4" stroke-width="1.5"/>
+<line x1="900" y1="80" x2="900" y2="470.00" stroke="#8793a4" stroke-width="1.5"/>
+<path d="M 80.00 470.00 L 81.83 470.00 L 83.67 470.00 L 85.50 470.00 L 87.34 470.00 L 89.17 470.00 L 91.01 470.00 L 92.84 470.00 L 94.68 470.00 L 96.51 470.00 L 98.34 469.99 L 100.18 469.99 L 102.01 469.98 L 103.85 469.98 L 105.68 469.97 L 107.52 469.95 L 109.35 469.94 L 111.19 469.92 L 113.02 469.90 L 114.85 469.88 L 116.69 469.85 L 118.52 469.81 L 120.36 469.78 L 122.19 469.73 L 124.03 469.68 L 125.86 469.63 L 127.70 469.57 L 129.53 469.50 L 131.36 469.42 L 133.20 469.34 L 135.03 469.25 L 136.87 469.15 L 138.70 469.04 L 140.54 468.93 L 142.37 468.80 L 144.21 468.67 L 146.04 468.52 L 147.87 468.36 L 149.71 468.20 L 151.54 468.02 L 153.38 467.83 L 155.21 467.63 L 157.05 467.41 L 158.88 467.19 L 160.72 466.95 L 162.55 466.70 L 164.38 466.44 L 166.22 466.16 L 168.05 465.87 L 169.89 465.56 L 171.72 465.24 L 173.56 464.91 L 175.39 464.56 L 177.23 464.20 L 179.06 463.82 L 180.89 463.43 L 182.73 463.02 L 184.56 462.60 L 186.40 462.16 L 188.23 461.71 L 190.07 461.24 L 191.90 460.75 L 193.74 460.25 L 195.57 459.73 L 197.40 459.20 L 199.24 458.65 L 201.07 458.08 L 202.91 457.50 L 204.74 456.90 L 206.58 456.28 L 208.41 455.65 L 210.25 455.00 L 212.08 454.33 L 213.91 453.65 L 215.75 452.95 L 217.58 452.24 L 219.42 451.51 L 221.25 450.76 L 223.09 449.99 L 224.92 449.21 L 226.76 448.41 L 228.59 447.60 L 230.43 446.77 L 232.26 445.93 L 234.09 445.06 L 235.93 444.19 L 237.76 443.29 L 239.60 442.38 L 241.43 441.46 L 243.27 440.52 L 245.10 439.56 L 246.94 438.59 L 248.77 437.60 L 250.60 436.60 L 252.44 435.58 L 254.27 434.55 L 256.11 433.50 L 257.94 432.44 L 259.78 431.37 L 261.61 430.28 L 263.45 429.18 L 265.28 428.06 L 267.11 426.93 L 268.95 425.79 L 270.78 424.63 L 272.62 423.46 L 274.45 422.28 L 276.29 421.08 L 278.12 419.87 L 279.96 418.65 L 281.79 417.42 L 283.62 416.17 L 285.46 414.92 L 287.29 413.65 L 289.13 412.37 L 290.96 411.08 L 292.80 409.78 L 294.63 408.47 L 296.47 407.14 L 298.30 405.81 L 300.13 404.47 L 301.97 403.11 L 303.80 401.75 L 305.64 400.38 L 307.47 399.00 L 309.31 397.61 L 311.14 396.21 L 312.98 394.80 L 314.81 393.39 L 316.64 391.96 L 318.48 390.53 L 320.31 389.09 L 322.15 387.65 L 323.98 386.19 L 325.82 384.73 L 327.65 383.27 L 329.49 381.79 L 331.32 380.31 L 333.15 378.83 L 334.99 377.33 L 336.82 375.83 L 338.66 374.33 L 340.49 372.82 L 342.33 371.31 L 344.16 369.79 L 346.00 368.27 L 347.83 366.74 L 349.66 365.21 L 351.50 363.67 L 353.33 362.13 L 355.17 360.59 L 357.00 359.04 L 358.84 357.49 L 360.67 355.94 L 362.51 354.38 L 364.34 352.83 L 366.17 351.27 L 368.01 349.70 L 369.84 348.14 L 371.68 346.57 L 373.51 345.00 L 375.35 343.43 L 377.18 341.86 L 379.02 340.29 L 380.85 338.72 L 382.68 337.15 L 384.52 335.57 L 386.35 334.00 L 388.19 332.42 L 390.02 330.85 L 391.86 329.27 L 393.69 327.70 L 395.53 326.13 L 397.36 324.55 L 399.19 322.98 L 401.03 321.41 L 402.86 319.84 L 404.70 318.27 L 406.53 316.71 L 408.37 315.14 L 410.20 313.58 L 412.04 312.02 L 413.87 310.46 L 415.70 308.90 L 417.54 307.34 L 419.37 305.79 L 421.21 304.24 L 423.04 302.69 L 424.88 301.15 L 426.71 299.61 L 428.55 298.07 L 430.38 296.53 L 432.21 295.00 L 434.05 293.47 L 435.88 291.95 L 437.72 290.43 L 439.55 288.91 L 441.39 287.39 L 443.22 285.89 L 445.06 284.38 L 446.89 282.88 L 448.72 281.38 L 450.56 279.89 L 452.39 278.40 L 454.23 276.92 L 456.06 275.44 L 457.90 273.97 L 459.73 272.50 L 461.57 271.04 L 463.40 269.58 L 465.23 268.12 L 467.07 266.68 L 468.90 265.23 L 470.74 263.80 L 472.57 262.37 L 474.41 260.94 L 476.24 259.52 L 478.08 258.10 L 479.91 256.69 L 481.74 255.29 L 483.58 253.89 L 485.41 252.50 L 487.25 251.12 L 489.08 249.74 L 490.92 248.37 L 492.75 247.00 L 494.59 245.64 L 496.42 244.29 L 498.26 242.94 L 500.09 241.60 L 501.92 240.26 L 503.76 238.93 L 505.59 237.61 L 507.43 236.30 L 509.26 234.99 L 511.10 233.69 L 512.93 232.39 L 514.77 231.10 L 516.60 229.82 L 518.43 228.55 L 520.27 227.28 L 522.10 226.02 L 523.94 224.76 L 525.77 223.52 L 527.61 222.27 L 529.44 221.04 L 531.28 219.82 L 533.11 218.60 L 534.94 217.38 L 536.78 216.18 L 538.61 214.98 L 540.45 213.79 L 542.28 212.61 L 544.12 211.43 L 545.95 210.26 L 547.79 209.10 L 549.62 207.94 L 551.45 206.79 L 553.29 205.65 L 555.12 204.52 L 556.96 203.39 L 558.79 202.27 L 560.63 201.16 L 562.46 200.06 L 564.30 198.96 L 566.13 197.87 L 567.96 196.79 L 569.80 195.71 L 571.63 194.64 L 573.47 193.58 L 575.30 192.52 L 577.14 191.48 L 578.97 190.44 L 580.81 189.40 L 582.64 188.38 L 584.47 187.36 L 586.31 186.35 L 588.14 185.34 L 589.98 184.35 L 591.81 183.36 L 593.65 182.37 L 595.48 181.40 L 597.32 180.43 L 599.15 179.47 L 600.98 178.51 L 602.82 177.57 L 604.65 176.63 L 606.49 175.69 L 608.32 174.77 L 610.16 173.85 L 611.99 172.93 L 613.83 172.03 L 615.66 171.13 L 617.49 170.24 L 619.33 169.35 L 621.16 168.47 L 623.00 167.60 L 624.83 166.74 L 626.67 165.88 L 628.50 165.03 L 630.34 164.18 L 632.17 163.35 L 634.00 162.52 L 635.84 161.69 L 637.67 160.87 L 639.51 160.06 L 641.34 159.26 L 643.18 158.46 L 645.01 157.67 L 646.85 156.88 L 648.68 156.11 L 650.51 155.33 L 652.35 154.57 L 654.18 153.81 L 656.02 153.06 L 657.85 152.31 L 659.69 151.57 L 661.52 150.83 L 663.36 150.11 L 665.19 149.39 L 667.02 148.67 L 668.86 147.96 L 670.69 147.26 L 672.53 146.56 L 674.36 145.87 L 676.20 145.18 L 678.03 144.50 L 679.87 143.83 L 681.70 143.16 L 683.53 142.50 L 685.37 141.85 L 687.20 141.20 L 689.04 140.55 L 690.87 139.91 L 692.71 139.28 L 694.54 138.65 L 696.38 138.03 L 698.21 137.42 L 700.04 136.81 L 701.88 136.20 L 703.71 135.60 L 705.55 135.01 L 707.38 134.42 L 709.22 133.84 L 711.05 133.26 L 712.89 132.69 L 714.72 132.12 L 716.55 131.56 L 718.39 131.00 L 720.22 130.45 L 722.06 129.90 L 723.89 129.36 L 725.73 128.83 L 727.56 128.30 L 729.40 127.77 L 731.23 127.25 L 733.06 126.73 L 734.90 126.22 L 736.73 125.72 L 738.57 125.22 L 740.40 124.72 L 742.24 124.23 L 744.07 123.74 L 745.91 123.26 L 747.74 122.78 L 749.57 122.31 L 751.41 121.84 L 753.24 121.37 L 755.08 120.91 L 756.91 120.46 L 758.75 120.01 L 760.58 119.56 L 762.42 119.12 L 764.25 118.68 L 766.09 118.25 L 767.92 117.82 L 769.75 117.40 L 771.59 116.98 L 773.42 116.56 L 775.26 116.15 L 777.09 115.74 L 778.93 115.34 L 780.76 114.94 L 782.60 114.54 L 784.43 114.15 L 786.26 113.77 L 788.10 113.38 L 789.93 113.00 L 791.77 112.63 L 793.60 112.25 L 795.44 111.89 L 797.27 111.52 L 799.11 111.16 L 800.94 110.80 L 802.77 110.45 L 804.61 110.10 L 806.44 109.76 L 808.28 109.41 L 810.11 109.07 L 811.95 108.74 L 813.78 108.41 L 815.62 108.08 L 817.45 107.75 L 819.28 107.43 L 821.12 107.11 L 822.95 106.80 L 824.79 106.49 L 826.62 106.18 L 828.46 105.87 L 830.29 105.57 L 832.13 105.27 L 833.96 104.98 L 835.79 104.69 L 837.63 104.40 L 839.46 104.11 L 841.30 103.83 L 843.13 103.55 L 844.97 103.27 L 846.80 103.00 L 848.64 102.73 L 850.47 102.46 L 852.30 102.19 L 854.14 101.93 L 855.97 101.67 L 857.81 101.41 L 859.64 101.16 L 861.48 100.91 L 863.31 100.66 L 865.15 100.41 L 866.98 100.17 L 868.81 99.93 L 870.65 99.69 L 872.48 99.46 L 874.32 99.23 L 876.15 99.00 L 877.99 98.77 L 879.82 98.54 L 881.66 98.32 L 883.49 98.10 L 885.32 97.88 L 887.16 97.67 L 888.99 97.45 L 890.83 97.24 L 892.66 97.04 L 894.50 96.83 L 896.33 96.63 L 898.17 96.43 L 900.00 96.23" fill="none" stroke="#7a8088" stroke-width="3" stroke-dasharray="8 6"/>
+<path d="M 80.00 470.00 L 900.00 124.11" fill="none" stroke="#e18730" stroke-width="3"/>
+<path d="M 80.00 470.00 L 98.34 470.00 L 98.34 426.67 L 102.01 426.67 L 102.01 383.33 L 256.11 383.33 L 256.11 340.00 L 900.00 340.00 L 900.00 296.67" fill="none" stroke="#2367ae" stroke-width="3.5" stroke-linejoin="round"/>
+<circle cx="182.73" cy="426.67" r="5" fill="#e18730" stroke="white" stroke-width="1.5"/>
+<circle cx="285.46" cy="383.33" r="5" fill="#e18730" stroke="white" stroke-width="1.5"/>
+<circle cx="388.19" cy="340.00" r="5" fill="#e18730" stroke="white" stroke-width="1.5"/>
+<circle cx="490.92" cy="296.67" r="5" fill="#e18730" stroke="white" stroke-width="1.5"/>
+<circle cx="593.65" cy="253.33" r="5" fill="#e18730" stroke="white" stroke-width="1.5"/>
+<circle cx="696.38" cy="210.00" r="5" fill="#e18730" stroke="white" stroke-width="1.5"/>
+<circle cx="799.11" cy="166.67" r="5" fill="#e18730" stroke="white" stroke-width="1.5"/>
+<circle cx="98.34" cy="426.67" r="4.5" fill="#2367ae" stroke="white" stroke-width="1.5"/>
+<circle cx="102.01" cy="383.33" r="4.5" fill="#2367ae" stroke="white" stroke-width="1.5"/>
+<circle cx="256.11" cy="340.00" r="4.5" fill="#2367ae" stroke="white" stroke-width="1.5"/>
+<rect x="71.34" y="392.67" width="54" height="22" rx="6" fill="#ffffff" stroke="#b9cce2"/>
+<text x="98.34" y="407.67" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#2367ae">10 KC</text>
+<rect x="75.01" y="349.33" width="54" height="22" rx="6" fill="#ffffff" stroke="#b9cce2"/>
+<text x="102.01" y="364.33" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#2367ae">12 KC</text>
+<rect x="229.11" y="306.00" width="54" height="22" rx="6" fill="#ffffff" stroke="#b9cce2"/>
+<text x="256.11" y="321.00" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#2367ae">96 KC</text>
+<circle cx="900.00" cy="124.11" r="5.5" fill="#e18730" stroke="white" stroke-width="1.5"/>
+<rect x="836.00" y="131.23" width="52" height="23" rx="7" fill="white" stroke="#e9c6a2" stroke-width="1.5"/>
+<text x="862.00" y="147.23" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#e18730">7.98</text>
+<circle cx="900.00" cy="96.23" r="5.5" fill="#7a8088" stroke="white" stroke-width="1.5"/>
+<rect x="820.00" y="88.11" width="68" height="23" rx="7" fill="white" stroke="#c8ccd1" stroke-width="1.5"/>
+<text x="854.00" y="104.11" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#7a8088">95.84%</text>
+<circle cx="900.00" cy="296.67" r="5.5" fill="#2367ae" stroke="white" stroke-width="1.5"/>
+<rect x="866.00" y="311.67" width="68" height="23" rx="7" fill="white" stroke="#b9cce2" stroke-width="1.5"/>
+<text x="900.00" y="327.67" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#2367ae">447 KC</text>
+<text x="490.00" y="528" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" fill="#17243a">KC</text>
+<text transform="translate(23 275.00) rotate(-90)" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" fill="#17243a">Drops</text>
+<text transform="translate(978 275.00) rotate(90)" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" fill="#17243a">Chance of 4+ drops</text>
+<line x1="80" y1="107" x2="120" y2="107" stroke="#2367ae" stroke-width="3.5"/>
+<text x="128" y="112" font-family="Arial, sans-serif" font-size="13" fill="#17243a">Your drops</text>
+<line x1="235" y1="107" x2="275" y2="107" stroke="#e18730" stroke-width="3"/>
+<circle cx="255" cy="107" r="5" fill="#e18730" stroke="white" stroke-width="1.5"/>
+<text x="283" y="112" font-family="Arial, sans-serif" font-size="13" fill="#17243a">Expected</text>
+<line x1="390" y1="107" x2="430" y2="107" stroke="#7a8088" stroke-width="3" stroke-dasharray="8 6"/>
+<text x="438" y="112" font-family="Arial, sans-serif" font-size="13" fill="#17243a">Chance of 4+ drops</text>
+</svg>

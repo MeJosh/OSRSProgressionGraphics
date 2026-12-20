@@ -1,0 +1,7 @@
+# Chance of the tracked drop per completion: 1 in 56.
+drop_rate_denominator = 56
+
+[chart]
+title = "Loot drops vs. expected items"
+chance_at_least_drops = 4
+max_items = 9

@@ -1,0 +1,173 @@
+# Each activity entry records completions on that date, not cumulative KC.
+[[activity]]
+date = 2026-10-02
+normal_kc = 1
+corrupted_kc = 2
+
+[[activity]]
+date = 2026-10-03
+corrupted_kc = 11 # Cumulative corrupted KC: 13
+
+[[activity]]
+date = 2026-10-04
+corrupted_kc = 4 # Cumulative corrupted KC: 17
+
+[[activity]]
+date = 2026-10-05
+corrupted_kc = 4 # Cumulative corrupted KC: 21
+
+[[activity]]
+date = 2026-10-07
+corrupted_kc = 7 # Cumulative corrupted KC: 28
+
+[[activity]]
+date = 2026-10-08
+corrupted_kc = 4 # Cumulative corrupted KC: 32
+
+[[activity]]
+date = 2026-10-09
+corrupted_kc = 10 # Cumulative corrupted KC: 42
+
+[[activity]]
+date = 2026-10-10
+corrupted_kc = 11 # Cumulative corrupted KC: 53
+
+[[activity]]
+date = 2026-10-11
+corrupted_kc = 1 # Cumulative corrupted KC: 54
+
+[[activity]]
+date = 2026-10-12
+corrupted_kc = 4 # Cumulative corrupted KC: 58
+
+[[activity]]
+date = 2026-10-13
+corrupted_kc = 7 # Cumulative corrupted KC: 65
+
+[[activity]]
+date = 2026-10-14
+corrupted_kc = 10 # Cumulative corrupted KC: 75
+
+[[activity]]
+date = 2026-10-15
+corrupted_kc = 7 # Cumulative corrupted KC: 82
+
+[[activity]]
+date = 2026-10-16
+corrupted_kc = 20 # Cumulative corrupted KC: 102
+
+[[activity]]
+date = 2026-10-17
+corrupted_kc = 1 # Cumulative corrupted KC: 103
+
+[[activity]]
+date = 2026-10-19
+corrupted_kc = 8 # Cumulative corrupted KC: 111
+
+[[activity]]
+date = 2026-10-20
+corrupted_kc = 17 # Cumulative corrupted KC: 128
+
+[[activity]]
+date = 2026-10-21
+corrupted_kc = 3 # Cumulative corrupted KC: 131
+
+[[activity]]
+date = 2026-10-25
+corrupted_kc = 2 # Cumulative corrupted KC: 133
+
+[[activity]]
+date = 2026-10-26
+corrupted_kc = 9 # Cumulative corrupted KC: 142
+
+[[activity]]
+date = 2026-10-27
+corrupted_kc = 27 # Cumulative corrupted KC: 169
+
+[[activity]]
+date = 2026-10-28
+corrupted_kc = 5 # Cumulative corrupted KC: 174
+
+[[activity]]
+date = 2026-10-29
+corrupted_kc = 2 # Cumulative corrupted KC: 176
+
+[[activity]]
+date = 2026-10-30
+corrupted_kc = 7 # Cumulative corrupted KC: 183
+
+[[activity]]
+date = 2026-10-31
+corrupted_kc = 5 # Cumulative corrupted KC: 188
+
+[[activity]]
+date = 2026-11-01
+corrupted_kc = 7 # Cumulative corrupted KC: 195
+
+[[activity]]
+date = 2026-11-02
+corrupted_kc = 14 # Cumulative corrupted KC: 209
+
+[[activity]]
+date = 2026-11-03
+corrupted_kc = 1 # Cumulative corrupted KC: 210
+
+# Drop dates can be added when known; KC is counted within the stated mode.
+[[drops]]
+item = "Crystal Armor Seed"
+mode = "corrupted"
+kc = 9
+
+[[drops]]
+item = "Crystal Weapon Seed"
+mode = "corrupted"
+kc = 14
+date = 2026-10-04
+
+[[drops]]
+item = "Enhanced Crystal Weapon Seed"
+mode = "corrupted"
+kc = 45
+date = 2026-10-10
+
+[[drops]]
+item = "Crystal Armor Seed"
+mode = "corrupted"
+kc = 65
+date = 2026-10-13
+
+[[drops]]
+item = "Enhanced Crystal Weapon Seed"
+mode = "corrupted"
+kc = 70
+date = 2026-10-14
+
+[[drops]]
+item = "Crystal Weapon Seed"
+mode = "corrupted"
+kc = 72
+date = 2026-10-14
+
+[[drops]]
+item = "Crystal Weapon Seed"
+mode = "corrupted"
+kc = 85
+date = 2026-10-16
+
+[[drops]]
+item = "Crystal Weapon Seed"
+mode = "corrupted"
+kc = 106
+date = 2026-10-19
+
+[[drops]]
+item = "Crystal Weapon Seed"
+mode = "corrupted"
+kc = 138
+date = 2026-10-26
+
+[[drops]]
+item = "Crystal Armor Seed"
+mode = "corrupted"
+kc = 148
+date = 2026-10-27

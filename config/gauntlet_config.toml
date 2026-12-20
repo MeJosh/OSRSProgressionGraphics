@@ -1,0 +1,20 @@
+# Drop chances are per completion. Each rate is the denominator of 1 in N.
+tracked_items = [
+  "Crystal Armor Seed",
+  "Crystal Weapon Seed",
+  "Enhanced Crystal Weapon Seed",
+  "Youngllef",
+]
+comparison_mode = "corrupted"
+
+[drop_rates.normal]
+"Crystal Armor Seed" = 120
+"Crystal Weapon Seed" = 120
+"Enhanced Crystal Weapon Seed" = 2000
+"Youngllef" = 2000
+
+[drop_rates.corrupted]
+"Crystal Armor Seed" = 50
+"Crystal Weapon Seed" = 50
+"Enhanced Crystal Weapon Seed" = 400
+"Youngllef" = 800
