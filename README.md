@@ -24,4 +24,4 @@ To copy and upload new screenshots, install Git and GitHub CLI (`gh`), sign in w
 python sync_runelite_screenshots.py
 ```
 
-To sync one account, use `python sync_runelite_screenshots.py --only "MeJrsh"` (the account folder name is case sensitive). On another computer, clone only the account repositories you want, for example `gh repo clone MeJosh/runelite-screenshots-mejrsh`.
+To sync one account, use `python sync_runelite_screenshots.py --only "ACCOUNT_FOLDER_NAME"` (the account folder name is case sensitive). On another computer, clone only the account repositories you want with `gh repo clone MeJosh/runelite-screenshots-ACCOUNT_SLUG`.
